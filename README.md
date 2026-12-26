@@ -59,3 +59,13 @@ cosign verify \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
   ghcr.io/thesalmanahmd/devsecops-pipeline@sha256:<digest>
 ```
+
+## Where it fits
+
+| Stage | Project |
+|---|---|
+| **DevSecOps:** build, scan and sign | This project |
+| **DevOps:** deploy from Git and repair drift | [gitops-platform](https://github.com/thesalmanahmd/gitops-platform) |
+| **AIOps:** diagnose and respond | [agentic-incident-response](https://github.com/thesalmanahmd/agentic-incident-response) |
+
+Each one runs on its own.
